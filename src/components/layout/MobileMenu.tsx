@@ -8,13 +8,7 @@ import { MenuIcon } from "../ui/icons";
  * but it now closes itself when a link inside it is tapped, when you tap outside it,
  * or when you press Escape.
  */
-export function MobileMenu({
-  label,
-  children,
-}: {
-  label: string;
-  children: ReactNode;
-}) {
+export function MobileMenu({ label, children }: { label: string; children: ReactNode }) {
   const ref = useRef<HTMLDetailsElement>(null);
 
   useEffect(() => {
@@ -47,8 +41,7 @@ export function MobileMenu({
       <div
         onClick={(e) => {
           // Any link tapped inside the panel (page links, #work anchor, language switch) closes it.
-          if ((e.target as HTMLElement).closest("a") && ref.current)
-            ref.current.open = false;
+          if ((e.target as HTMLElement).closest("a") && ref.current) ref.current.open = false;
         }}
         className="absolute right-0 top-12 w-64 rounded-2xl border border-gold/30 bg-navy-deep p-4 shadow-xl"
       >

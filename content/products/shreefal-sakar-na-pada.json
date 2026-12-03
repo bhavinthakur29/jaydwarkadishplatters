@@ -1,0 +1,277 @@
+[
+  {
+    "slug": "maroon-shreefal-radha-krishna-frame",
+    "name": {
+      "en": "Maroon shreefal set with Radha-Krishna frame",
+      "hi": "राधा-कृष्ण फ्रेम के साथ मैरून श्रीफल सेट",
+      "gu": "રાધા-કૃષ્ણ ફ્રેમ સાથે મરૂન શ્રીફળ સેટ"
+    },
+    "images": [
+      {
+        "src": "maroon-shreefal-radha-krishna-frame-tray.webp",
+        "alt": {
+          "en": "Maroon shreefal set with Radha-Krishna frame",
+          "hi": "राधा-कृष्ण फ्रेम के साथ मैरून श्रीफल सेट",
+          "gu": "રાધા-કૃષ્ણ ફ્રેમ સાથે મરૂન શ્રીફળ સેટ"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 300,
+        "note": {
+          "en": "with tray",
+          "hi": "ट्रे के साथ",
+          "gu": "ટ્રે સાથે"
+        }
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "peacock-feather-shreefal-set",
+    "name": {
+      "en": "Peacock-feather shreefal set",
+      "hi": "मोरपंख वाला श्रीफल सेट",
+      "gu": "મોરપીંછવાળો શ્રીફળ સેટ"
+    },
+    "images": [
+      {
+        "src": "peacock-feather-shreefal-set-with-basket.webp",
+        "alt": {
+          "en": "Peacock-feather shreefal set in a decorated basket",
+          "hi": "सजी बास्केट में मोरपंख वाला श्रीफल सेट",
+          "gu": "સજાવેલી બાસ્કેટમાં મોરપીંછવાળો શ્રીફળ સેટ"
+        }
+      },
+      {
+        "src": "peacock-feather-shreefal-set-without-basket.webp",
+        "alt": {
+          "en": "Peacock-feather shreefal set without a basket",
+          "hi": "बिना बास्केट के मोरपंख वाला श्रीफल सेट",
+          "gu": "બાસ્કેટ વગર મોરપીંછવાળો શ્રીફળ સેટ"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 400,
+        "note": {
+          "en": "with basket",
+          "hi": "बास्केट के साथ",
+          "gu": "બાસ્કેટ સાથે"
+        }
+      },
+      {
+        "amount": 350,
+        "note": {
+          "en": "without basket",
+          "hi": "बिना बास्केट के",
+          "gu": "બાસ્કેટ વગર"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "magenta-pearl-shreefal",
+    "name": {
+      "en": "Magenta pearl shreefal",
+      "hi": "मैजेंटा मोती श्रीफल",
+      "gu": "મેજેન્ટા મોતી શ્રીફળ"
+    },
+    "images": [
+      {
+        "src": "magenta-pearl-shreefal.webp",
+        "alt": {
+          "en": "Magenta pearl shreefal",
+          "hi": "मैजेंटा मोती श्रीफल",
+          "gu": "મેજેન્ટા મોતી શ્રીફળ"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 400
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "peach-net-peacock-feather-shreefal",
+    "name": {
+      "en": "Peach net shreefal with peacock feathers",
+      "hi": "मोरपंख के साथ पीच नेट श्रीफल",
+      "gu": "મોરપીંછ સાથે પીચ નેટ શ્રીફળ"
+    },
+    "images": [
+      {
+        "src": "peach-tulle-peacock-feather-shreefal.webp",
+        "alt": {
+          "en": "Peach net shreefal with peacock feathers",
+          "hi": "मोरपंख के साथ पीच नेट श्रीफल",
+          "gu": "મોરપીંછ સાથે પીચ નેટ શ્રીફળ"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 250
+      }
+    ]
+  },
+  {
+    "slug": "maroon-lotus-shreefal-set",
+    "name": {
+      "en": "Maroon lotus shreefal set",
+      "hi": "मैरून कमल श्रीफल सेट",
+      "gu": "મરૂન કમળ શ્રીફળ સેટ"
+    },
+    "images": [
+      {
+        "src": "maroon-lotus-shreefal-set-with-tray.webp",
+        "alt": {
+          "en": "Maroon lotus shreefal set on a tray with a Radha-Krishna frame",
+          "hi": "राधा-कृष्ण फ्रेम वाली ट्रे पर मैरून कमल श्रीफल सेट",
+          "gu": "રાધા-કૃષ્ણ ફ્રેમવાળી ટ્રે પર મરૂન કમળ શ્રીફળ સેટ"
+        }
+      },
+      {
+        "src": "maroon-lotus-shreefal-set-without-tray.webp",
+        "alt": {
+          "en": "Maroon lotus shreefal set without a tray",
+          "hi": "बिना ट्रे के मैरून कमल श्रीफल सेट",
+          "gu": "ટ્રે વગર મરૂન કમળ શ્રીફળ સેટ"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 450,
+        "note": {
+          "en": "with tray",
+          "hi": "ट्रे के साथ",
+          "gu": "ટ્રે સાથે"
+        }
+      },
+      {
+        "amount": 400,
+        "note": {
+          "en": "without tray",
+          "hi": "बिना ट्रे के",
+          "gu": "ટ્રે વગર"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "peacock-arch-shreefal-tray",
+    "name": {
+      "en": "Peacock-arch shreefal tray",
+      "hi": "मोर आर्च श्रीफल ट्रे",
+      "gu": "મોર કમાન શ્રીફળ ટ્રે"
+    },
+    "images": [
+      {
+        "src": "peacock-arch-shreefal-tray.webp",
+        "alt": {
+          "en": "Peacock-arch shreefal tray",
+          "hi": "मोर आर्च श्रीफल ट्रे",
+          "gu": "મોર કમાન શ્રીફળ ટ્રે"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 350,
+        "note": {
+          "en": "budget friendly",
+          "hi": "बजट फ्रेंडली",
+          "gu": "બજેટ ફ્રેન્ડલી"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "green-mirror-work-shreefal-basket",
+    "name": {
+      "en": "Green mirror-work shreefal basket",
+      "hi": "हरा मिरर-वर्क श्रीफल बास्केट",
+      "gu": "લીલો મિરર-વર્ક શ્રીફળ બાસ્કેટ"
+    },
+    "images": [
+      {
+        "src": "green-mirror-work-shreefal-basket.webp",
+        "alt": {
+          "en": "Green mirror-work shreefal basket",
+          "hi": "हरा मिरर-वर्क श्रीफल बास्केट",
+          "gu": "લીલો મિરર-વર્ક શ્રીફળ બાસ્કેટ"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 700,
+        "note": {
+          "en": "with basket",
+          "hi": "बास्केट के साथ",
+          "gu": "બાસ્કેટ સાથે"
+        }
+      },
+      {
+        "amount": 650,
+        "note": {
+          "en": "without basket",
+          "hi": "बिना बास्केट के",
+          "gu": "બાસ્કેટ વગર"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "ghungroo-sakar-na-pada",
+    "name": {
+      "en": "Ghungroo sakar na pada",
+      "hi": "घुंघरू वाले साकर के पड़े",
+      "gu": "ઘૂંઘરુવાળા સાકરના પડા"
+    },
+    "images": [
+      {
+        "src": "ghungroo-sakar-na-pada.webp",
+        "alt": {
+          "en": "Ghungroo sakar na pada",
+          "hi": "घुंघरू वाले साकर के पड़े",
+          "gu": "ઘૂંઘરુવાળા સાકરના પડા"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 800
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "mirror-work-sakar-na-pada",
+    "name": {
+      "en": "Mirror-work sakar na pada",
+      "hi": "मिरर-वर्क साकर के पड़े",
+      "gu": "મિરર-વર્ક સાકરના પડા"
+    },
+    "images": [
+      {
+        "src": "mirror-work-sakar-na-pada.webp",
+        "alt": {
+          "en": "Mirror-work sakar na pada",
+          "hi": "मिरर-वर्क साकर के पड़े",
+          "gu": "મિરર-વર્ક સાકરના પડા"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 400
+      }
+    ]
+  }
+]

@@ -19,7 +19,7 @@ content/
   categories.json      the categories (name, intro, SEO text in en/hi/gu)
   products/<slug>.json one file per category: the products shown in it
 messages/              UI text (buttons, nav, labels): en.json hi.json gu.json
-public/images/<cat>/   optimised photos
+public/images/<cat>/   optimised photos (<cat> = the category slug)
 public/brand/          logo.svg, og.png  (placeholders, see TODO)
 raw-images/<cat>/      your original downloads (git-ignored)
 src/lib/content.ts     the ONLY file that reads content/*.json
@@ -36,12 +36,17 @@ Components never read JSON directly. To move to a CMS or Supabase later, rewrite
 
 ```json
 {
-  "slug": "ring-plate-with-lights",
-  "name": { "en": "Ring plate with lights", "hi": "लाइट वाली रिंग प्लेट", "gu": "લાઇટવાળી રિંગ પ્લેટ" },
-  "description": { "en": "Handcrafted ring plate with warm lights. Colours customisable." },
+  "slug": "maroon-lotus-shreefal-set",
+  "name": { "en": "Maroon lotus shreefal set", "hi": "मैरून कमल श्रीफल सेट", "gu": "મરૂન કમળ શ્રીફળ સેટ" },
   "images": [
-    { "src": "engagement-ring-plate-with-lights.webp",
-      "alt": { "en": "Handcrafted engagement ring plate with lights", "gu": "લાઇટવાળી હાથે બનાવેલી સગાઈ રિંગ પ્લેટ" } }
+    { "src": "maroon-lotus-shreefal-set-with-tray.webp",
+      "alt": { "en": "Maroon lotus shreefal set on a tray" } },
+    { "src": "maroon-lotus-shreefal-set-without-tray.webp",
+      "alt": { "en": "Maroon lotus shreefal set without a tray" } }
+  ],
+  "prices": [
+    { "amount": 450, "note": { "en": "with tray",    "hi": "ट्रे के साथ",   "gu": "ટ્રે સાથે" } },
+    { "amount": 400, "note": { "en": "without tray", "hi": "बिना ट्रे के", "gu": "ટ્રે વગર" } }
   ],
   "featured": true
 }
@@ -49,7 +54,16 @@ Components never read JSON directly. To move to a CMS or Supabase later, rewrite
 
 4. `bun run validate`. It reports typos, unknown language keys, missing images and missing translations.
 
-Notes: `hi`/`gu` are optional (English is shown if missing). `"featured": true` puts it on the home page. `"published": false` hides it. The first image is the cover (extra images are stored for the later ordering phase; the gallery currently shows the cover). **Delete the `sample-design-*` placeholder products and `public/images/*/sample-*.webp` once real photos are in**, and update each category's `cover` in `categories.json`.
+Notes:
+- `hi`/`gu` are optional (English is shown if missing).
+- **Photos:** the first image is the card photo; the viewer steps through all of a product's photos. Cards show each photo at its real proportions (masonry), so wide and tall photos both work.
+- **Prices:** `prices` is a list, so one product can have variants. Prices appear only while `"showPrices": true` in `content/site.json`; set it to `false` to hide every price site-wide (they stay in the data). Prices are in rupees.
+- `"featured": true` puts a product on the home page (the home page mixes categories). `"published": false` hides a product without deleting it.
+- The current content comes from her three catalogue PDFs (Peacock Tray, Shreefal & Sakar na Pada, Dry Fruits & Hampers).
+
+## Hidden product to review
+
+`chocolate-bouquet` (in `content/products/dry-fruits-hampers.json`) is set to `"published": false` because every photo of it shows a customer's face. Once your friend confirms she has that person's permission, change it to `true`, or swap in a photo of the bouquet alone.
 
 ## Adding a category
 

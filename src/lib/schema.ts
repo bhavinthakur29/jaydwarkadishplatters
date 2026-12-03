@@ -57,6 +57,8 @@ export const SiteSchema = z.strictObject({
     )
     .default([]),
   areaServed: z.array(z.string()).default([]),
+  /** false hides every product price on the site (prices stay in the JSON). */
+  showPrices: z.boolean().default(false),
   social: z.strictObject({
     instagram: z.url(),
     instagramHandle: z.string(),
@@ -102,6 +104,19 @@ export const ProductSchema = z.strictObject({
       }),
     )
     .min(1),
+  /**
+   * Price(s) in rupees. Use several entries for variants, e.g.
+   * [{ "amount": 450, "note": { "en": "with tray" } }, { "amount": 400, "note": { "en": "without tray" } }]
+   * Only shown when site.json has "showPrices": true.
+   */
+  prices: z
+    .array(
+      z.strictObject({
+        amount: z.number().positive(),
+        note: LocalizedText.optional(),
+      }),
+    )
+    .default([]),
   tags: z.array(z.string()).default([]),
   featured: z.boolean().default(false),
   /** Set to false to hide a product without deleting it. */

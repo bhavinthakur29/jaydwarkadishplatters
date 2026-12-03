@@ -1,0 +1,362 @@
+[
+  {
+    "slug": "dry-fruit-chocolate-tray",
+    "name": {
+      "en": "Dry fruit & chocolate tray",
+      "hi": "ड्राई फ्रूट और चॉकलेट ट्रे",
+      "gu": "ડ્રાય ફ્રૂટ અને ચોકલેટ ટ્રે"
+    },
+    "images": [
+      {
+        "src": "dry-fruit-chocolate-tray.webp",
+        "alt": {
+          "en": "Dry fruit & chocolate tray",
+          "hi": "ड्राई फ्रूट और चॉकलेट ट्रे",
+          "gu": "ડ્રાય ફ્રૂટ અને ચોકલેટ ટ્રે"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 300
+      }
+    ]
+  },
+  {
+    "slug": "chocolate-gift-tray",
+    "name": {
+      "en": "Chocolate gift tray",
+      "hi": "चॉकलेट गिफ्ट ट्रे",
+      "gu": "ચોકલેટ ગિફ્ટ ટ્રે"
+    },
+    "images": [
+      {
+        "src": "chocolate-gift-tray.webp",
+        "alt": {
+          "en": "Chocolate gift tray",
+          "hi": "चॉकलेट गिफ्ट ट्रे",
+          "gu": "ચોકલેટ ગિફ્ટ ટ્રે"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 250
+      }
+    ]
+  },
+  {
+    "slug": "dry-fruit-single-letter",
+    "name": {
+      "en": "Dry fruit letter (single)",
+      "hi": "ड्राई फ्रूट अक्षर (सिंगल)",
+      "gu": "ડ્રાય ફ્રૂટ અક્ષર (સિંગલ)"
+    },
+    "images": [
+      {
+        "src": "dry-fruit-letter-a.webp",
+        "alt": {
+          "en": "Dry fruit letter A with a flower",
+          "hi": "फूल के साथ ड्राई फ्रूट अक्षर A",
+          "gu": "ફૂલ સાથે ડ્રાય ફ્રૂટ અક્ષર A"
+        }
+      },
+      {
+        "src": "dry-fruit-letter-s.webp",
+        "alt": {
+          "en": "Dry fruit letter S with a flower",
+          "hi": "फूल के साथ ड्राई फ्रूट अक्षर S",
+          "gu": "ફૂલ સાથે ડ્રાય ફ્રૂટ અક્ષર S"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 350
+      }
+    ],
+    "description": {
+      "en": "Initials made from dry fruits and finished with flowers. Available as a single letter, a double letter, or a double letter with a heart.",
+      "hi": "ड्राई फ्रूट से बने और फूलों से सजे इनिशियल अक्षर। सिंगल अक्षर, डबल अक्षर या दिल के साथ डबल अक्षर में उपलब्ध।",
+      "gu": "ડ્રાય ફ્રૂટથી બનેલા અને ફૂલોથી સજાવેલા ઇનિશિયલ અક્ષર. સિંગલ અક્ષર, ડબલ અક્ષર અથવા દિલ સાથે ડબલ અક્ષરમાં ઉપલબ્ધ."
+    },
+    "featured": true
+  },
+  {
+    "slug": "dry-fruit-double-letters",
+    "name": {
+      "en": "Dry fruit letters (double)",
+      "hi": "ड्राई फ्रूट अक्षर (डबल)",
+      "gu": "ડ્રાય ફ્રૂટ અક્ષર (ડબલ)"
+    },
+    "images": [
+      {
+        "src": "dry-fruit-double-letters-sa.webp",
+        "alt": {
+          "en": "Dry fruit letters S and A",
+          "hi": "ड्राई फ्रूट अक्षर S और A",
+          "gu": "ડ્રાય ફ્રૂટ અક્ષર S અને A"
+        }
+      },
+      {
+        "src": "dry-fruit-double-letters-nr.webp",
+        "alt": {
+          "en": "Dry fruit letters N and R",
+          "hi": "ड्राई फ्रूट अक्षर N और R",
+          "gu": "ડ્રાય ફ્રૂટ અક્ષર N અને R"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 650
+      }
+    ]
+  },
+  {
+    "slug": "dry-fruit-letters-with-heart",
+    "name": {
+      "en": "Dry fruit letters with heart",
+      "hi": "दिल के साथ ड्राई फ्रूट अक्षर",
+      "gu": "દિલ સાથે ડ્રાય ફ્રૂટ અક્ષર"
+    },
+    "images": [
+      {
+        "src": "dry-fruit-double-letters-with-heart.webp",
+        "alt": {
+          "en": "Dry fruit letters with heart",
+          "hi": "दिल के साथ ड्राई फ्रूट अक्षर",
+          "gu": "દિલ સાથે ડ્રાય ફ્રૂટ અક્ષર"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 800
+      }
+    ]
+  },
+  {
+    "slug": "chocolate-basket-with-flowers",
+    "name": {
+      "en": "Chocolate basket with flowers",
+      "hi": "फूलों वाली चॉकलेट बास्केट",
+      "gu": "ફૂલોવાળી ચોકલેટ બાસ્કેટ"
+    },
+    "images": [
+      {
+        "src": "chocolate-basket-with-flowers.webp",
+        "alt": {
+          "en": "Chocolate basket with flowers",
+          "hi": "फूलों वाली चॉकलेट बास्केट",
+          "gu": "ફૂલોવાળી ચોકલેટ બાસ્કેટ"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 400
+      }
+    ]
+  },
+  {
+    "slug": "three-tier-chocolate-tower",
+    "name": {
+      "en": "Three-tier chocolate tower",
+      "hi": "तीन परत वाला चॉकलेट टॉवर",
+      "gu": "ત્રણ સ્તરનો ચોકલેટ ટાવર"
+    },
+    "images": [
+      {
+        "src": "three-tier-chocolate-tower.webp",
+        "alt": {
+          "en": "Three-tier chocolate tower",
+          "hi": "तीन परत वाला चॉकलेट टॉवर",
+          "gu": "ત્રણ સ્તરનો ચોકલેટ ટાવર"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 350
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "chocolate-tower-with-flowers",
+    "name": {
+      "en": "Chocolate tower with flowers",
+      "hi": "फूलों वाला चॉकलेट टॉवर",
+      "gu": "ફૂલોવાળો ચોકલેટ ટાવર"
+    },
+    "images": [
+      {
+        "src": "chocolate-tower-with-flowers.webp",
+        "alt": {
+          "en": "Chocolate tower with flowers",
+          "hi": "फूलों वाला चॉकलेट टॉवर",
+          "gu": "ફૂલોવાળો ચોકલેટ ટાવર"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 500
+      }
+    ]
+  },
+  {
+    "slug": "chocolate-bouquet",
+    "name": {
+      "en": "Chocolate bouquet",
+      "hi": "चॉकलेट बुके",
+      "gu": "ચોકલેટ બુકે"
+    },
+    "images": [
+      {
+        "src": "chocolate-bouquet-with-peach-roses.webp",
+        "alt": {
+          "en": "Gold-wrapped chocolate bouquet with peach roses",
+          "hi": "पीच गुलाबों के साथ गोल्डन चॉकलेट बुके",
+          "gu": "પીચ ગુલાબ સાથે ગોલ્ડન ચોકલેટ બુકે"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 900
+      }
+    ],
+    "published": false
+  },
+  {
+    "slug": "dry-fruit-tower-with-flowers",
+    "name": {
+      "en": "Dry fruit tower with flowers",
+      "hi": "फूलों वाला ड्राई फ्रूट टॉवर",
+      "gu": "ફૂલોવાળો ડ્રાય ફ્રૂટ ટાવર"
+    },
+    "images": [
+      {
+        "src": "dry-fruit-tower-with-flowers.webp",
+        "alt": {
+          "en": "Dry fruit tower with flowers",
+          "hi": "फूलों वाला ड्राई फ्रूट टॉवर",
+          "gu": "ફૂલોવાળો ડ્રાય ફ્રૂટ ટાવર"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 1100
+      }
+    ],
+    "featured": true
+  },
+  {
+    "slug": "wedding-party-gift-hamper",
+    "name": {
+      "en": "Wedding party gift hamper",
+      "hi": "वेडिंग पार्टी गिफ्ट हैम्पर",
+      "gu": "વેડિંગ પાર્ટી ગિફ્ટ હેમ્પર"
+    },
+    "images": [
+      {
+        "src": "wedding-fun-gift-hamper.webp",
+        "alt": {
+          "en": "Wedding party gift hamper",
+          "hi": "वेडिंग पार्टी गिफ्ट हैम्पर",
+          "gu": "વેડિંગ પાર્ટી ગિફ્ટ હેમ્પર"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 400
+      }
+    ],
+    "tags": [
+      "hamper"
+    ]
+  },
+  {
+    "slug": "diwali-gift-hamper",
+    "name": {
+      "en": "Diwali gift hamper",
+      "hi": "दिवाली गिफ्ट हैम्पर",
+      "gu": "દિવાળી ગિફ્ટ હેમ્પર"
+    },
+    "images": [
+      {
+        "src": "diwali-gift-hamper.webp",
+        "alt": {
+          "en": "Diwali gift hamper",
+          "hi": "दिवाली गिफ्ट हैम्पर",
+          "gu": "દિવાળી ગિફ્ટ હેમ્પર"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 500
+      }
+    ],
+    "tags": [
+      "hamper",
+      "diwali"
+    ]
+  },
+  {
+    "slug": "baby-shower-bouquet",
+    "name": {
+      "en": "Baby shower bouquet",
+      "hi": "बेबी शावर बुके",
+      "gu": "બેબી શાવર બુકે"
+    },
+    "images": [
+      {
+        "src": "baby-shower-baby-care-bouquet.webp",
+        "alt": {
+          "en": "Baby shower bouquet",
+          "hi": "बेबी शावर बुके",
+          "gu": "બેબી શાવર બુકે"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 550
+      }
+    ],
+    "tags": [
+      "baby-shower"
+    ]
+  },
+  {
+    "slug": "pink-photo-card-gift-bouquet",
+    "name": {
+      "en": "Pink gift bouquet with photo cards",
+      "hi": "फोटो कार्ड वाला पिंक गिफ्ट बुके",
+      "gu": "ફોટો કાર્ડવાળો પિંક ગિફ્ટ બુકે"
+    },
+    "images": [
+      {
+        "src": "pink-photo-card-gift-bouquet.webp",
+        "alt": {
+          "en": "Pink gift bouquet with photo cards",
+          "hi": "फोटो कार्ड वाला पिंक गिफ्ट बुके",
+          "gu": "ફોટો કાર્ડવાળો પિંક ગિફ્ટ બુકે"
+        }
+      }
+    ],
+    "prices": [
+      {
+        "amount": 350
+      }
+    ],
+    "tags": [
+      "baby-shower"
+    ]
+  }
+]

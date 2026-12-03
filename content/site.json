@@ -47,12 +47,15 @@
     "country": "IN"
   },
   "hours": [],
-  "areaServed": ["Una"],
+  "areaServed": [
+    "Una"
+  ],
   "social": {
     "instagram": "https://www.instagram.com/jaydwarkadishplatters_decorx/",
     "instagramHandle": "@jaydwarkadishplatters_decorx"
   },
   "map": {
     "url": "https://maps.app.goo.gl/QwCF7FuyPGYKim2K6"
-  }
+  },
+  "showPrices": true
 }

@@ -7,13 +7,7 @@ import { LanguageSwitcher } from "../ui/LanguageSwitcher";
 import { PhoneIcon, WhatsAppIcon } from "../ui/icons";
 import { MobileMenu } from "./MobileMenu";
 
-export function Header({
-  locale,
-  messages,
-}: {
-  locale: Locale;
-  messages: Messages;
-}) {
+export function Header({ locale, messages }: { locale: Locale; messages: Messages }) {
   const site = getSite();
   const name = localize(site.name, locale);
 
@@ -27,34 +21,17 @@ export function Header({
   return (
     <header className="sticky top-0 z-40 border-b border-gold/30 bg-navy-deep/95 text-cream backdrop-blur">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-3 px-4 sm:px-6">
-        <Link
-          href={localePath(locale, "/")}
-          className="flex min-w-0 items-center gap-3"
-          aria-label={name}
-        >
+        <Link href={localePath(locale, "/")} className="flex min-w-0 items-center gap-3" aria-label={name}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={site.logo}
-            alt=""
-            width={40}
-            height={40}
-            className="size-10 shrink-0 rounded-full"
-          />
+          <img src={site.logo} alt="" width={40} height={40} className="size-10 shrink-0 rounded-full" />
           <span className="truncate font-display text-base font-semibold leading-tight sm:text-lg">
             {localize(site.shortName, locale)}
           </span>
         </Link>
 
-        <nav
-          aria-label={messages.nav.mainNav}
-          className="hidden items-center gap-7 text-sm md:flex"
-        >
+        <nav aria-label={messages.nav.mainNav} className="hidden items-center gap-7 text-sm md:flex">
           {links.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              className="text-cream/85 transition-colors hover:text-gold"
-            >
+            <Link key={l.href} href={l.href} className="text-cream/85 transition-colors hover:text-gold">
               {l.label}
             </Link>
           ))}
@@ -81,7 +58,6 @@ export function Header({
             WhatsApp
           </a>
 
-          {/* Mobile menu: a <details> element, so it works without any JavaScript. */}
           {/* Mobile menu: closes itself when a link is tapped (see MobileMenu). */}
           <MobileMenu label={messages.nav.menu}>
             <nav aria-label={messages.nav.mainNav} className="flex flex-col">
@@ -96,10 +72,7 @@ export function Header({
               ))}
             </nav>
             <div className="mt-3 border-t border-gold/20 pt-3">
-              <LanguageSwitcher
-                locale={locale}
-                label={messages.switcher.label}
-              />
+              <LanguageSwitcher locale={locale} label={messages.switcher.label} />
             </div>
           </MobileMenu>
         </div>

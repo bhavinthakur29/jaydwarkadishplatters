@@ -6,6 +6,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import { imageSize } from "image-size";
 import { z } from "zod";
 import type { Locale } from "./i18n";
 import {
@@ -54,10 +55,15 @@ function parse<T extends z.ZodType>(schema: T, data: unknown, label: string): z.
   );
 }
 
+/** A product whose images also carry their real pixel size (read from the files, so layouts never jump). */
+export type ResolvedProduct = Omit<Product, "images"> & {
+  images: (Product["images"][number] & { width: number; height: number })[];
+};
+
 type Catalog = {
   site: Site;
   categories: Category[];
-  products: Record<string, Product[]>;
+  products: Record<string, ResolvedProduct[]>;
 };
 
 function load(): Catalog {
@@ -68,7 +74,7 @@ function load(): Catalog {
 
   const problems: string[] = [];
   const seenCategories = new Set<string>();
-  const products: Record<string, Product[]> = {};
+  const products: Record<string, ResolvedProduct[]> = {};
 
   const imageExists = (relative: string) => fs.existsSync(path.join(IMAGES_DIR, relative));
 
@@ -87,16 +93,27 @@ function load(): Catalog {
       : [];
 
     const seenProducts = new Set<string>();
+    const resolved: ResolvedProduct[] = [];
     for (const product of list) {
       if (seenProducts.has(product.slug)) problems.push(`${file}: duplicate product slug "${product.slug}"`);
       seenProducts.add(product.slug);
+      const images: ResolvedProduct["images"] = [];
       for (const image of product.images) {
-        if (!imageExists(`${category.slug}/${image.src}`)) {
-          problems.push(`${file} → ${product.slug}: image "public/images/${category.slug}/${image.src}" not found`);
+        const relative = `${category.slug}/${image.src}`;
+        if (!imageExists(relative)) {
+          problems.push(`${file} → ${product.slug}: image "public/images/${relative}" not found`);
+          continue;
         }
+        const { width, height } = imageSize(fs.readFileSync(path.join(IMAGES_DIR, relative)));
+        if (!width || !height) {
+          problems.push(`${file} → ${product.slug}: could not read the size of "public/images/${relative}"`);
+          continue;
+        }
+        images.push({ ...image, width, height });
       }
+      resolved.push({ ...product, images });
     }
-    products[category.slug] = list;
+    products[category.slug] = resolved;
   }
 
   // A products file with no matching category would be silently ignored, so flag it.
@@ -137,20 +154,31 @@ export function getCategory(slug: string): Category | undefined {
 }
 
 /** Published products of a category, in file order. */
-export function getProducts(categorySlug: string): Product[] {
+export function getProducts(categorySlug: string): ResolvedProduct[] {
   return (catalog().products[categorySlug] ?? []).filter((p) => p.published);
 }
 
-export type FeaturedItem = { category: Category; product: Product };
+export type FeaturedItem = { category: Category; product: ResolvedProduct };
 
+/** Featured products, taking turns between categories so the home page shows a mix. */
 export function getFeaturedProducts(limit = 8): FeaturedItem[] {
+  const lists = catalog().categories.map((category) =>
+    getProducts(category.slug)
+      .filter((p) => p.featured)
+      .map((product) => ({ category, product })),
+  );
   const out: FeaturedItem[] = [];
-  for (const category of catalog().categories) {
-    for (const product of getProducts(category.slug)) {
-      if (product.featured) out.push({ category, product });
+  for (let round = 0; out.length < limit; round++) {
+    let added = false;
+    for (const list of lists) {
+      if (list[round] && out.length < limit) {
+        out.push(list[round]);
+        added = true;
+      }
     }
+    if (!added) break;
   }
-  return out.slice(0, limit);
+  return out;
 }
 
 /** Pick the right language, falling back to English if a translation is missing. */
